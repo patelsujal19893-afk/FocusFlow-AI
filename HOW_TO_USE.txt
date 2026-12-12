@@ -1,0 +1,34 @@
+FocusFlow AI – update of 11 December 2026
+=======================================
+
+WHAT IS NEW
+- My Study Plan: "Edit or delete a task" (story 1). Delete needs the "Confirm delete" tick.
+- AI Lecture Notes: privacy notice above the PDF uploader (story 16).
+- Fix: "Keep me signed in" now always works after logging out and in again (defect D10).
+- 45 automated tests (3 new ones for edit/delete). All pass.
+- New README.md and README_INSTALL.txt, and the editable diagram files in docs/diagrams/
+- Fix: "pytest --cov" now reports the 83% coverage of the six logic modules (it showed 41% before)
+
+HOW TO INSTALL (about 5 minutes)
+1. Close the app if it is running (Ctrl + C in the terminal).
+2. Open the "project" folder in this ZIP. Select everything inside it
+   (including the hidden folders .github and .streamlit and the file .gitignore).
+3. Copy it into your own FocusFlow project folder. When Windows/Mac asks,
+   choose "Replace the files in the destination".
+   Your .streamlit/secrets.toml is NOT in this ZIP, so your API key is not touched.
+4. In the terminal, inside your project folder, run:
+       python -m pytest
+   You should see "45 passed". Take the screenshot for evidence E12 now.
+5. Start the app again:
+       python -m streamlit run app_problem.py
+6. Delete these old backup files from your project folder before you push to GitHub:
+       app - Copy.py, app_backup.py, app_before_animations.py.py, app_recovery_backup.py,
+       app_problem_original_backup.py, style_beckup.css, and every file ending in .orig
+7. Commit and push to GitHub. Then take the GitHub Actions screenshot (evidence E16).
+
+OTHER FILES
+- project/docs/diagrams: the editable draw.io files of every diagram in the report.
+  Open them at app.diagrams.net (File > Open from > Device) if you want to change one.
+
+STILL IMPORTANT
+- Rotate (replace) your Gemini API key – the old one was inside the original ZIP.

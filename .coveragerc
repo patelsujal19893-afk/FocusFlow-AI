@@ -1,0 +1,9 @@
+[run]
+# measure only the six logic modules (the Streamlit UI file is tested in the browser instead)
+include =
+    ai_engine.py
+    scheduler.py
+    db.py
+    auth.py
+    app_store.py
+    notes_ai.py
